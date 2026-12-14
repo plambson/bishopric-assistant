@@ -1,0 +1,4 @@
+# Your ward's filled-in settings. Keep them out of public repos.
+skills/bishopric-assistant/references/ward-config.md
+dist/
+.DS_Store
